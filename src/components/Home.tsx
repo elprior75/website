@@ -1,20 +1,10 @@
-type Station = {
-    name: string,
-    platform: string,
-    status: 'active' | 'inactive'
-}
+import { stations } from '../stations'
 
-const stations: Station[] = [
-    { name: 'Osaka', platform: '1', status: 'inactive' },
-    { name: 'Kyoto', platform: '2', status: 'inactive'},
-    { name: 'Record Club', platform: '3', status: 'active'},
-]
-
-type HomeProps = {
+type Home = {
     title: string
 }
 
-export function Home({ title }: HomeProps) {
+export function Home({ title }: Home) {
     return (
     <main> 
         <h2>{title}</h2>
