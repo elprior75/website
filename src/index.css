@@ -5,11 +5,15 @@
   --yellow: #f5b800;
   --white: #fdfefe;
   --orange: #e4572e;
+  --gutter: max(clamp(1rem, 4vw, 3rem), (100vw - 84rem) / 2);
+  --enamel: #e9edec;
+  --steel: #55616a;
+
 }
 
 body {
   margin: 0;
   background: var(--board);
   color: var(--text);
-  font-family: system-ui, sans-serif;
+  font-family: 'Zen Kaku Gothic New', system-ui, sans-serif;
 }

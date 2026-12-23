@@ -1,4 +1,4 @@
-import { Link } from 'react-router'
+import { Link, NavLink } from 'react-router'
 
 type HeaderProps = {
     header: string
@@ -7,7 +7,13 @@ type HeaderProps = {
 export function Header({ header }: HeaderProps) {
     return (
         <header className="site-header">
-            <Link to="/">{header}</Link>
+            <Link to="/" className="wordmark">
+                {header} <span lang="ja">エル・プリオル</span>
+            </Link>
+        <nav>
+            <NavLink to="/">Departures</NavLink>
+            <NavLink to="/about-me">About Me</NavLink>
+        </nav>
         </header>
     )
 }
