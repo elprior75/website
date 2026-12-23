@@ -1,11 +1,12 @@
 import './App.css'
+import { Header } from './components/Header'
 
 function App() {
   return (
     <>
       <section id="center">
         <div>
-          <h1>El Prior Dev</h1>
+          <Header header="El Prior Dev" />
         </div>
       </section>
     </>
