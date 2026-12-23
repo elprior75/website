@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { stations } from '../stations'
 
 type Home = {
@@ -10,10 +11,12 @@ export function Home({ title }: Home) {
         <h2>{title}</h2>
         <ul className="board">
             {stations.map((station) => (
-                <li key={station.name} className="row">
+                <li key={station.name}>
+                    <Link to={`/station/${station.slug}`} className="row">
                     <span>{station.name}</span>
                     <span>{station.platform}</span>
                     <span className={station.status}>{station.status}</span>
+                    </Link>
                 </li>
             ))}
         </ul>
