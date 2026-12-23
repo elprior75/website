@@ -7,10 +7,10 @@
   display: grid;
   grid-template-columns: 1fr 4rem 8rem;
   background: var(--flap);
-  padding: 0;
-  margin-bottom: 1;
+  padding: 0.75 rem 1rm;
+  margin-bottom: 4px;
   text-transform: uppercase;
-  letter-spacing: normal;
+  letter-spacing: 0.1em;
 }
 
 .active {
