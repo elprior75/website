@@ -3,14 +3,16 @@ import './App.css'
 import { StationPage } from './components/StationPage'
 import { Header } from './components/Header'
 import { Home } from './components/Home'
+import { AboutMe } from './components/About'
 
 function App() {
   return (
     <>
-      <Header header="El Prior Dev" />
+      <Header header="El Prior" />
       <Routes>
         <Route path="/" element={<Home title="Departures" />} />
         <Route path= "/station/:slug" element={<StationPage/>} />
+        <Route path="/about-me" element={<AboutMe/>} />
       </Routes>
     </>
   )
