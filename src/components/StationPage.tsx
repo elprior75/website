@@ -12,8 +12,6 @@ export function StationPage() {
                 <h1>{station.name}</h1>
             </div>
             <div className="details"> 
-                <p>Platform {station.platform}</p>
-                <p className={station.status}>{station.status}</p>
                 <p>You have now arrived at {station.name} Station!</p>
                 <Link to={"/"}>Back to departures</Link>
             </div>
