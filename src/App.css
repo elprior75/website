@@ -1,0 +1,18 @@
+.board {
+  list-style: none;
+  padding: 0
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 4rem 8rem;
+  background: var(--flap);
+  padding: 0;
+  margin-bottom: 1;
+  text-transform: uppercase;
+  letter-spacing: normal;
+}
+
+.active {
+  color: var(--yellow)
+}

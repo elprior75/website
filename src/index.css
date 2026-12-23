@@ -1,0 +1,13 @@
+:root {
+  --board: #101314;
+  --flap: #1f2527;
+  --text: #f3f0e4;
+  --yellow: #f5b800;
+}
+
+body {
+  margin: 0;
+  background: var(--board);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}

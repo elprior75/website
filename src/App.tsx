@@ -1,14 +1,12 @@
 import './App.css'
 import { Header } from './components/Header'
+import { Home } from './components/Home'
 
 function App() {
   return (
     <>
-      <section id="center">
-        <div>
-          <Header header="El Prior Dev" />
-        </div>
-      </section>
+      <Header header="El Prior Dev" />
+      <Home title="Departures" />
     </>
   )
 }
