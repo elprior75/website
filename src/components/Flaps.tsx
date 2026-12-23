@@ -1,3 +1,5 @@
+import { Flap } from './Flap'
+
 type FlapsProps = {
     text: string,
     length: number
@@ -8,7 +10,7 @@ export function Flaps({text, length} : FlapsProps) {
     return(
         <span className="flaps">
             {letters.map((letter, index) => (
-                <span key={index} className="flap">{letter}</span>
+                <Flap key={index} letter={letter} />
             ))}
         </span>
     )
