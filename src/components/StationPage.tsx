@@ -9,7 +9,7 @@ export function StationPage() {
         <main>
             <div className="sign">
                 {station.nameJa && <p className="sign-ja" lang="ja">{station.nameJa}</p>}
-                <h2>{station.name}</h2>
+                <h1>{station.name}</h1>
             </div>
             <div className="details"> 
                 <p>Platform {station.platform}</p>

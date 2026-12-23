@@ -7,8 +7,8 @@ type Home = {
 
 export function Home({ title }: Home) {
     return (
-    <main> 
-        <h2>{title}</h2>
+    <main className="home"> 
+        <h1>{title}</h1>
         <ul className="board">
             {stations.map((station) => (
                 <li key={station.name}>
