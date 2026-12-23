@@ -14,8 +14,12 @@ export function Flap({ letter }: FlapProps) {
         const timer = setTimeout(() => {
             const next = (REEL.indexOf(shown) + 1) % REEL.length // go back to the start after last reel character is reached
             setShown(REEL[next])
-        }, 20)
+        }, 60)
         return () => clearTimeout(timer) // cancel the timer if tile is shown, ie if user clicks through to a station
     }, [shown, target])
-    return <span className="flap">{shown}</span>
+    return (
+        <span className="flap">
+            <span key={shown} className="flap-letter">{shown}</span>  
+        </span>
+    ) // key={shown} = change the key once element appears -> throw away old span + create new -> roll animation plays for each letter
 }
