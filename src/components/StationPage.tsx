@@ -7,11 +7,16 @@ export function StationPage() {
     if (!station) return <p>No station here</p>
     return (
         <main>
-            <h2>{station.name}</h2>
-            <p>Platform {station.platform}</p>
-            <p className={station.status}>{station.status}</p>
-            <p>{station.description}</p>
-            <Link to={"/"}>Back to departures</Link>
+            <div className="sign">
+                {station.nameJa && <p className="sign-ja" lang="ja">{station.nameJa}</p>}
+                <h2>{station.name}</h2>
+            </div>
+            <div className="details"> 
+                <p>Platform {station.platform}</p>
+                <p className={station.status}>{station.status}</p>
+                <p>{station.description}</p>
+                <Link to={"/"}>Back to departures</Link>
+            </div>
         </main>
     )
 }

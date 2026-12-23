@@ -18,3 +18,34 @@
 .active {
   color: var(--yellow)
 }
+
+.sign {
+  background: var(--white);
+  color: var(--board);
+  padding: 3rem 1rem;
+  text-align: center;
+  border-bottom: 1rem solid var(--orange);
+}
+
+.sign h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.sign-ja {
+  margin: 0;
+  font-weight: 900;
+  font-size: 4rem;
+}
+
+.details {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  line-height: 1.6;
+}
+
+.details a {
+  color: var(--yellow)
+}
+
