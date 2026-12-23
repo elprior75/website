@@ -1,11 +1,12 @@
 import { Link } from 'react-router'
 import { stations } from '../stations'
+import { Flaps } from './Flaps'
 
-type Home = {
+type HomeProps = {
     title: string
 }
 
-export function Home({ title }: Home) {
+export function Home({ title }: HomeProps) {
     return (
     <main className="home"> 
         <h1>{title}</h1>
@@ -13,7 +14,7 @@ export function Home({ title }: Home) {
             {stations.map((station) => (
                 <li key={station.name}>
                     <Link to={`/station/${station.slug}`} className="row">
-                    <span>{station.name}</span>
+                    <Flaps text={station.name} length={12} />
                     <span>{station.platform}</span>
                     <span className={station.status}>{station.status}</span>
                     </Link>

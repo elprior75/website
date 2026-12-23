@@ -68,3 +68,15 @@
   font-weight: 900;
   font-size: 1.5rem;
 }
+
+.flaps {
+  display: flex;
+  gap: 2px;
+}
+
+.flap {
+  width: 1.5rem;
+  background: var(--board);
+  text-align: center;
+  letter-spacing: 0;
+}
