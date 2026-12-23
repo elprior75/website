@@ -99,5 +99,10 @@
 
 .flap-letter {
   display: block;
-  animation: fold 60ms ease-out;
+  animation: fold 80ms ease-out;
+}
+
+@keyframes fold {
+  from { transform: rotateX(-90deg); }
+  to { transform: rotateX(0); }
 }
