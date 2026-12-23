@@ -14,7 +14,7 @@ export function Flap({ letter }: FlapProps) {
         const timer = setTimeout(() => {
             const next = (REEL.indexOf(shown) + 1) % REEL.length // go back to the start after last reel character is reached
             setShown(REEL[next])
-        }, 60)
+        }, 20)
         return () => clearTimeout(timer) // cancel the timer if tile is shown, ie if user clicks through to a station
     }, [shown, target])
     return (
