@@ -2,10 +2,10 @@
 
 My personal site, showcasing what I write, what I make, and where I go.
 
-## What I'm working on:
+## What I'm working on now:
 - Building out the About Me section, styled as a vertical line map. Each 'stop' is a different fact.
 
-## What I'm working on next:
+## What I'll be working on next:
 - Actually deploy the thing to elprior.dev
 - Dockerise the image & build an automated CI/CD pipeline with Github Actions
 - Create a 'gallery' section for travel pictures, with a persistent mount
