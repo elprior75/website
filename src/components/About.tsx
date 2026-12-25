@@ -1,18 +1,22 @@
+import { aboutStops } from "../stops"
+
 export function AboutMe() {
     return (
         <main>
             <div className="sign">
-                <p className="signJa" lang="ja">自己紹介</p>
+                <p className="sign-ja" lang="ja">自己紹介</p>
                 <h1>About Me</h1>
             </div>
-            <div className="details">
-                <p>My name is El.</p>
-                <p>I started developing 2 years ago.</p>
-                <p lang="no">Jeg studerer norsk.</p>
-                <p>I am studying Norwegian.</p>
-                <p lang="ja">私も日本語を勉強しています。</p>
-                <p>I am also studying Japanese.</p>
-            </div>        
+            <ol className="line-map">
+                {aboutStops.map((stop) => (
+                    <li key={stop.text} className="stop">
+                        <span className="stop=text">{stop.text}</span>
+                        {stop.translation && (
+                            <span className="stop-translation" lang={stop.lang}>{stop.translation}</span>
+                        )}
+                    </li>
+                ))}
+            </ol>        
         </main>
     )
 }
