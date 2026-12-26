@@ -11,8 +11,8 @@ export function AboutMe() {
                 {aboutStops.map((stop) => (
                     <li key={stop.text} className="stop">
                         <span className="stop=text">{stop.text}</span>
-                        {stop.translation && (
-                            <span className="stop-translation" lang={stop.lang}>{stop.translation}</span>
+                        {stop.subtext && (
+                            <span className="stop-translation" lang={stop.lang}>{stop.subtext}</span>
                         )}
                     </li>
                 ))}

@@ -1,12 +1,12 @@
 type Stop = {
     text: string,
-    translation?: string,
+    subtext?: string,
     lang?: string,
 }
 
 export const aboutStops: Stop[] = [
     { text: 'My name is El.' },
-    { text: 'I started developing 2 years ago.' },
-    { text: 'I am studying Norwegian.', translation: 'Jeg studerer norsk.', lang: 'nb' },
-    { text: 'I am also studying Japanese.', translation: '私も日本語を勉強しています。', lang: 'ja' },
+    { text: 'I started developing 2 years ago.', subtext: 'I specialise professionally in Platform Engineering, DevOps / DevSecOps and Cloud Computing (AWS)' },
+    { text: 'I am studying Norwegian.', subtext: 'Jeg studerer norsk.', lang: 'nb' },
+    { text: 'I am also studying Japanese.', subtext: '私も日本語を勉強しています。', lang: 'ja' },
 ]
