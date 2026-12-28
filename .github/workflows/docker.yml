@@ -8,9 +8,16 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest # Sets VM type
+    permissions:
+      contents: read    # To check out the code
+      packages: write   # To push to GHCR
     steps:
       - name: Check out code
         uses: actions/checkout@v5 # Clone the repo onto the VM (@v5 pins the checkout action version)
 
-      - name: Check Dockerfile exists
-        run: ls -la && docker --version
+      - name: Log in to GHCR
+        uses: docker/login-action@v3 
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }} # User who triggered the run
+          password: ${{ secrets.GITHUB_TOKEN }} # Automatic token
