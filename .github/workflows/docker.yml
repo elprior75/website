@@ -44,3 +44,5 @@ jobs:
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }} # Add metadata to image (links package to source repo on Github)
+          cache-from: type=gha # Load layers saved from earlier runs using GitHub Actions cache storage before building
+          cache-to: type=gha,mode=max # Save layers after building for next time, max saves layers for every stage
