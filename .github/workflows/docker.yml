@@ -21,3 +21,26 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }} # User who triggered the run
           password: ${{ secrets.GITHUB_TOKEN }} # Automatic token
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Work out image tags
+        id: meta # Name the step so later steps can easily read results (steps.meta.outputs etc..)
+        uses: docker/metadata-action@v5
+        with:
+          images: ghrc.io/${{ github.repository }}  # Should become 'elprior75/website'
+          tags: |
+            type=sha
+            type=raw,value=latest,enable={{is_default_branch}} 
+          # type=sha adds the commit tag, so every image can be traced to an exact commit.
+          # alias 'latest' for convenience 
+
+      - name: Build and push
+        uses: docker/build-push-action@v6
+        with:
+          context: . # Use the checked out repo
+          platforms: linux/amd64 # Github runners already on amd64 but adding for clarity
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }} # Add metadata to image (links package to source repo on Github)
