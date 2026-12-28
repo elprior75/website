@@ -1,0 +1,16 @@
+name: Build and push Docker image
+
+on:
+  push:
+    branches: [main] # Runs on every push to main
+  workflow_dispatch: # Adds 'Run workflow' button to Actions tab for reruns without a commit
+
+jobs:
+  build:
+    runs-on: ubuntu-latest # Sets VM type
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v5 # Clone the repo onto the VM (@v5 pins the checkout action version)
+
+      - name: Check Dockerfile exists
+        run: ls -la && docker --version
