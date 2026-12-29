@@ -1,0 +1,8 @@
+elprior.dev {
+    encode zstd gzip
+    reverse_proxy website:80
+}
+
+www.elprior.dev {
+    redir https://elprior.dev{uri} permanent
+}

@@ -1,0 +1,22 @@
+services:
+  website:
+    image: ghcr.io/elprior75/website:latest
+    restart: unless-stopped   # restart after crashes and reboots
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:                     # only Caddy is reachable from outside
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"          # HTTP/3
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data       # certificates are kept here, so they survive restarts
+      - caddy_config:/config
+    depends_on:
+      - website
+
+volumes:
+  caddy_data:
+  caddy_config:

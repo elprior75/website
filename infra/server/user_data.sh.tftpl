@@ -1,0 +1,20 @@
+#!/bin/bash
+set -euo pipefail   # stop at the first failed command
+
+apt-get update
+apt-get install -y docker.io docker-compose-v2
+systemctl enable --now docker   # start Docker now, and on every boot
+usermod -aG docker ubuntu       # let the ubuntu user run docker without sudo
+
+mkdir -p /opt/website
+
+cat > /opt/website/compose.yaml <<'EOF'
+${compose}
+EOF
+
+cat > /opt/website/Caddyfile <<'EOF'
+${caddyfile}
+EOF
+
+cd /opt/website
+docker compose up -d
