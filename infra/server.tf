@@ -60,6 +60,7 @@ resource "aws_instance" "website" {
   instance_type          = "t3.micro"
   key_name               = aws_key_pair.website.key_name
   vpc_security_group_ids = [aws_security_group.website.id]
+  iam_instance_profile   = aws_iam_instance_profile.website.name
   user_data = templatefile("${path.module}/server/user_data.sh.tftpl", {
     compose   = file("${path.module}/server/compose.yaml")
     caddyfile = file("${path.module}/server/Caddyfile")
