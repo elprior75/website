@@ -46,3 +46,36 @@ jobs:
           labels: ${{ steps.meta.outputs.labels }} # Add metadata to image (links package to source repo on Github)
           cache-from: type=gha # Load layers saved from earlier runs using GitHub Actions cache storage before building
           cache-to: type=gha,mode=max # Save layers after building for next time, max saves layers for every stage
+  
+  deploy:
+    needs: build # Wait until new image has been pushed
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write # Allow job to request a GitHub OIDC token which gets exchanged for AWS creds
+    steps:
+      - name: AWS Login
+        uses: aws-actions/configure-aws-credentials@v5
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: eu-west-2
+      
+      - name: Pull & restart on the server
+        env:
+          INSTANCE_ID: ${{ vars.EC2_INSTANCE_ID }}
+        run: |
+          # Send script to server through SSM, keep command ID
+          COMMAND_ID=$(aws ssm send-command \
+            --instance-ids "$INSTANCE_ID" \
+            --document-name AWS-RunShellScript \
+            --comment "Deploy ${{ github.sha }}" \
+            --parameters 'commands=["set -e","cd /opt/website","docker compose pull","docker compose up -d","docker image prune -f"]' \
+            --query Command.CommandId --output text)
+
+          # Wait for the script to finish. If fail: remember & print output
+          STATUS=0
+          aws ssm wait command-executed --command-id "$COMMAND_ID" --instance-id "$INSTANCE_ID" || STATUS=$?
+
+          aws ssm get-command-invocation --command-id "$COMMAND_ID" --instance-id "$INSTANCE_ID" \
+            --query '[Status, StandardOutputContent, StandardErrorContent]' --output text
+
+          exit $STATUS
