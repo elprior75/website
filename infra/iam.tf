@@ -44,7 +44,7 @@ resource "aws_iam_role" "github_deploy" {
       Condition = {
         StringEquals = {
           "token.actions.githubusercontent.com:aud" = "sts.amazonaws.com"
-          "token.actions.githubusercontent.com:sub" = "repo:elprior75/website:ref:refs/heads/main"
+          "token.actions.githubusercontent.com:sub" = "repo:elprior75@276053234/website@1508462771:ref:refs/heads/main"
         }
       }
     }]
