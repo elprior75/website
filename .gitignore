@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Terraform bobs n bits
+.terraform/
+*.tfstate
+*.tfstate.*
