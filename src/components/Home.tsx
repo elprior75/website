@@ -1,26 +1,23 @@
-import { Link } from 'react-router'
-import { stations } from '../types/stations'
-import { Tiles } from './Tiles'
+import { Link } from "react-router";
+import { posts, SECTION_KEYS, SECTIONS } from "../types/posts";
+import { PostIndex } from "./PostIndex";
+import { Board } from "./Board";
 
-type HomeProps = {
-    title: string
-}
+const SHOWN = 5
 
-export function Home({ title }: HomeProps) {
+export function Home() {
     return (
-    <main className="home"> 
-        <h1>{title}</h1>
-        <ul className="board">
-            {stations.map((station) => (
-                <li key={station.name}>
-                    <Link to={`/station/${station.slug}`} className="row">
-                    <Tiles text={station.name} length={12} />
-                    <span>{station.platform}</span>
-                    <span className={station.status}>{station.status}</span>
-                    </Link>
-                </li>
+        <main className="wrap">
+            <h1 className="intro">Things I build, things I write, things I photograph.</h1>
+            {SECTION_KEYS.map((key) => (
+                <section key={key} className="home-section" aria-labelledby={`${key}-title`}>
+                    <h2 id={`${key}-title`}>
+                        <Link to={SECTIONS[key].path}>{SECTIONS[key].name}</Link>
+                    </h2>
+                    <PostIndex section={key} posts={posts[key].slice(0, SHOWN)} />
+                </section>
             ))}
-        </ul>
-    </main>
+            <Board />
+        </main>
     )
 }

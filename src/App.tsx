@@ -11,7 +11,7 @@ function App() {
     <>
       <Header header="El Prior" />
       <Routes>
-        <Route path="/" element={<Home title="Departures" />} />
+        <Route path="/" element={<Home />} />
         <Route path= "/station/:slug" element={<StationPage/>} />
         <Route path="/about-me" element={<AboutMe/>} />
       </Routes>
