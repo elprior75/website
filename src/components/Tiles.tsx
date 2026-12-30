@@ -1,16 +1,16 @@
-import { Flap } from './Flap'
+import { Tile } from './Tile'
 
-type FlapsProps = {
+type TileProps = {
     text: string,
     length: number
 }
 
-export function Flaps({text, length} : FlapsProps) {
+export function Tiles({text, length} : TileProps) {
     const letters = text.padEnd(length, ' ').split('')
     return(
-        <span className="flaps">
+        <span className="tiles">
             {letters.map((letter, index) => (
-                <Flap key={index} letter={letter} />
+                <Tile key={index} letter={letter} />
             ))}
         </span>
     )

@@ -1,6 +1,6 @@
 import { Link } from 'react-router'
-import { stations } from '../stations'
-import { Flaps } from './Flaps'
+import { stations } from '../types/stations'
+import { Tiles } from './Tiles'
 
 type HomeProps = {
     title: string
@@ -14,7 +14,7 @@ export function Home({ title }: HomeProps) {
             {stations.map((station) => (
                 <li key={station.name}>
                     <Link to={`/station/${station.slug}`} className="row">
-                    <Flaps text={station.name} length={12} />
+                    <Tiles text={station.name} length={12} />
                     <span>{station.platform}</span>
                     <span className={station.status}>{station.status}</span>
                     </Link>
