@@ -3,8 +3,8 @@
 My personal site, showcasing what I write, what I make, and where I go.
 
 ## What I'm working on now:
-- Building out the About Me section, styled as a vertical line map. Each 'stop' is a different fact.
-- Adding content to the homepage so it isn't just a fancy departure board..
+- Restyling the site to something more 'me', plus adding room for code projects, writing and photographs.
+    - Right now, it's too busy & the departures board takes centre-stage, when really this was just something I was messing around with in React.
 
 ## What I'll be working on next:
 - Mobile styling!
