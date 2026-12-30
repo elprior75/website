@@ -6,9 +6,9 @@ type HeaderProps = {
 
 export function Header({ header }: HeaderProps) {
     return (
-        <header className="site-header">
+        <header className="masthead wrap">
             <Link to="/" className="wordmark">
-                {header} <span lang="ja">エル・プリオル</span>
+                {header}<span lang="ja">エル・プリオル</span>
             </Link>
         <nav>
             <NavLink to="/">Departures</NavLink>

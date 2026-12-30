@@ -5,15 +5,64 @@
   --yellow: #f5b800;
   --white: #fdfefe;
   --orange: #e4572e;
-  --gutter: max(clamp(1rem, 4vw, 3rem), (100vw - 84rem) / 2);
+  --gutter: 1.25rem;
+  --column: 40rem;
   --enamel: #e9edec;
   --steel: #55616a;
-
+  --paper: #fff;
+  --ink: #1c1c1c;
+  --grey: #6a6a6a;
+  --rule: #e2e2e2;
 }
 
 body {
   margin: 0;
-  background: var(--board);
-  color: var(--text);
-  font-family: 'Zen Kaku Gothic New', system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.125rem/1.65 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif;
 }
+
+*, *::before, *::after { box-sizing: border-box; } 
+h1, h2, h3, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1, h2, h3 { line-height: 1.3; text-wrap: balance; }
+img { display: block; max-width: 100%; height: auto; }
+
+/* Remembering how to css:
+  - box-sizing: border-box: padding counts inside element width, not on top. width 100% + padding overflows!
+  - Reset margin / list styles: zeroing gets around browsers own internal spacing on h's / paragraphs / lists etc
+  - text-wrap: balance: spreads long title lines evenly, so one word doesn't end up on its own
+  - img styling: stop overflow on narrow screens, removes gap on inline images 
+*/
+
+a { color: inherit; text-decoration-thickness: 1px; text-decoration-color: #a8a8a8; text-underline-offset: 0.2em; }
+a:hover { text-decoration-color: currentcolor; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+/* 
+  - inherit text colour so no default blue
+  - + thin grey underline with darken on hover
+  - keyboard users see black outline on whatever they're tabbed to (not visible for mouse clicks)
+*/
+
+.wrap { width: min(100% - 2 * var(--gutter), var(--column)); margin-inline: auto; }
+
+/* 
+  - Desktop & phone responsive styling!
+  - content = --column wide or screen width minus --gutter on each side
+  - margin-inline auto centres
+*/
+
+.quiet { color: var(--grey); }
+
+/* 
+  - For dates / secondary information
+*/
+
+.masthead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 2rem; padding-block: 2rem 4rem; }
+.wordmark { font-weight: 700; text-decoration: none; }
+.wordmark [lang='ja'] { font-weight: 400; color: var(--grey); margin-left: 0.4em; }
+.masthead nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.masthead nav a { text-decoration: none; color: var(--grey); }
+.masthead nav a:hover { color: var(--ink); }
+.masthead nav a.active { color: var(--ink); text-decoration: underline; }
