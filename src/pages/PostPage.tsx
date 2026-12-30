@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router'
 import { posts, SECTIONS, type Section } from '../content/posts'
 import { monthOf } from '../utils/datesHelper'
+import { Markdown } from '../components/Markdown'
 
 type PostPageProps = {
     section: Section
@@ -17,7 +18,6 @@ export function PostPage({ section }: PostPageProps) {
         )
 
     const { name, path } = SECTIONS[section]
-    const { Body } = post
     return (
         <main className="wrap">
             <article>
@@ -27,7 +27,7 @@ export function PostPage({ section }: PostPageProps) {
                     <p className="standfirst">{post.summary}</p>
                 </header>
                 <div className="prose">
-                    <Body />
+                    <Markdown>{post.body}</Markdown>
                 </div>
             </article>
             <p className="neighbours">
