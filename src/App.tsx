@@ -4,6 +4,7 @@ import { StationPage } from './components/StationPage'
 import { Header } from './components/Header'
 import { Home } from './components/Home'
 import { AboutMe } from './components/About'
+import { Footer } from './components/Footer'
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Route path= "/station/:slug" element={<StationPage/>} />
         <Route path="/about-me" element={<AboutMe/>} />
       </Routes>
+      <Footer name="El Prior" />
     </>
   )
 }

@@ -59,6 +59,7 @@ a:hover { text-decoration-color: currentcolor; }
   - For dates / secondary information
 */
 
+/* Header */
 .masthead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 2rem; padding-block: 2rem 4rem; }
 .wordmark { font-weight: 700; text-decoration: none; }
 .wordmark [lang='ja'] { font-weight: 400; color: var(--grey); margin-left: 0.4em; }
@@ -66,3 +67,7 @@ a:hover { text-decoration-color: currentcolor; }
 .masthead nav a { text-decoration: none; color: var(--grey); }
 .masthead nav a:hover { color: var(--ink); }
 .masthead nav a.active { color: var(--ink); text-decoration: underline; }
+
+/* Footer */
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; margin-top: 6rem; padding-block: 1.5rem 3rem; border-top: 1px solid var(--rule); color: var(--grey); }
+.footer nav { display: flex; gap: 1.25rem; }
