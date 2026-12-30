@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import { SECTIONS, type Post, type Section } from '../types/posts'
+import { SECTIONS, type Post, type Section } from '../content/posts'
 import { monthOf } from '../utils/datesHelper'
 
 type PostIndexProps = {

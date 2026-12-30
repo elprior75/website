@@ -1,5 +1,5 @@
-import { posts, SECTIONS, type Section } from '../types/posts'
-import { PostIndex } from './PostIndex'
+import { posts, SECTIONS, type Section } from '../content/posts'
+import { PostIndex } from '../components/PostIndex'
 
 type SectionPageProps = {
     section: Section

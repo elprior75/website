@@ -1,5 +1,5 @@
 import type { ComponentType } from 'react'
-import { DeparturesBoardArticle } from '../components/articles/DeparturesBoard'
+import { DeparturesBoardArticle } from './articles/DeparturesBoard'
 export type Section = 'code' | 'writing'
 
 export type Post = {

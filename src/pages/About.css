@@ -1,0 +1,48 @@
+/* About Me */
+
+.line-map {
+  list-style: none;
+}
+
+.stop {
+  position: relative;
+  padding: 0 0 2.5rem 2.5rem;
+}
+
+.stop-text {
+  display: block;
+  font-weight: 700;
+}
+
+.stop-translation {
+  display: block;
+  color: var(--grey);
+  font-size: 1rem;
+}
+
+.stop::after {
+  content: '';
+  position: absolute;
+  left: 0.6rem;
+  top: 0.9rem;
+  bottom: -0.9rem;
+  width: 2px;
+  background: var(--ink);
+}
+
+.stop::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  left: 0.25rem;
+  top: 0.55rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+}
+
+.stop:last-child::after {
+  display: none;
+}

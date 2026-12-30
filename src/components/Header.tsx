@@ -1,5 +1,5 @@
 import { Link, NavLink } from 'react-router'
-import { SECTION_KEYS, SECTIONS } from '../types/posts'
+import { SECTION_KEYS, SECTIONS } from '../content/posts'
 
 type HeaderProps = {
     header: string

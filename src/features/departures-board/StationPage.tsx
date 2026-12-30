@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router'
-import { stations } from '../types/stations'
+import { stations } from './stations'
 
 export function StationPage() {
     const { slug } = useParams()

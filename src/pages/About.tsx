@@ -1,4 +1,5 @@
-import { aboutStops } from '../types/stops'
+import { aboutStops } from '../content/stops'
+import './About.css'
 
 export function AboutMe() {
     return (

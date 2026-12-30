@@ -1,4 +1,4 @@
-import { Board } from '../Board'
+import { Board } from '../../features/departures-board/Board'
 
 export function DeparturesBoardArticle() {
     return (
@@ -10,10 +10,13 @@ export function DeparturesBoardArticle() {
                 </figcaption>
             </figure>
 
-            <h2>What it is</h2>
+            <h2>What?</h2>
             <p>gotta write dis</p>
 
-            <h2>How it works</h2>
+            <h2>Why?</h2>
+            <p>gotta write dis</p>
+
+            <h2>How?</h2>
             <p>and dis</p>
         </>
     )

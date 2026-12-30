@@ -1,6 +1,6 @@
 import { Link } from 'react-router'
-import { posts, SECTION_KEYS, SECTIONS } from '../types/posts'
-import { PostIndex } from './PostIndex'
+import { posts, SECTION_KEYS, SECTIONS } from '../content/posts'
+import { PostIndex } from '../components/PostIndex'
 
 const SHOWN = 5
 

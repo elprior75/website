@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
-import { stations } from '../types/stations'
+import './board.css'
+import { stations } from './stations'
 import { Tiles } from './Tiles'
 
 export function Board() {

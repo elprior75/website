@@ -1,12 +1,11 @@
 import { Routes, Route } from 'react-router'
-import './App.css'
-import { StationPage } from './components/StationPage'
+import { StationPage } from './features/departures-board/StationPage'
 import { Header } from './components/Header'
-import { Home } from './components/Home'
-import { AboutMe } from './components/About'
+import { Home } from './pages/Home'
+import { AboutMe } from './pages/About'
 import { Footer } from './components/Footer'
-import { SectionPage } from './components/SectionPage'
-import { PostPage } from './components/PostPage'
+import { SectionPage } from './pages/SectionPage'
+import { PostPage } from './pages/PostPage'
 
 function App() {
     return (
