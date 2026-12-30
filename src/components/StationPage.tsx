@@ -6,19 +6,17 @@ export function StationPage() {
     const station = stations.find((p) => p.slug === slug)
     if (!station) return <p>No station here</p>
     return (
-        <main>
-            <div className="sign">
-                {station.nameJa && (
-                    <p className="sign-ja" lang="ja">
-                        {station.nameJa}
-                    </p>
-                )}
-                <h1>{station.name}</h1>
-            </div>
-            <div className="details">
-                <p>You have now arrived at {station.name} Station!</p>
-                <Link to={'/'}>Back to departures</Link>
-            </div>
+        <main className="wrap">
+            <header className="post-head">
+                <h1>
+                    {station.name}
+                    {station.nameJa && <span lang="ja">{station.nameJa}</span>}
+                </h1>
+                <p className="standfirst">You have now arrived at {station.name} Station!</p>
+            </header>
+            <p>
+                <Link to="/code/departures-board">Back to departures</Link>
+            </p>
         </main>
     )
 }

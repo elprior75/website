@@ -1,4 +1,5 @@
 import { Link, NavLink } from 'react-router'
+import { SECTION_KEYS, SECTIONS } from '../types/posts'
 
 type HeaderProps = {
     header: string
@@ -12,8 +13,12 @@ export function Header({ header }: HeaderProps) {
                 <span lang="ja">エル・プリオル</span>
             </Link>
             <nav>
-                <NavLink to="/">Departures</NavLink>
-                <NavLink to="/about-me">About Me</NavLink>
+                {SECTION_KEYS.map((key) => (
+                    <NavLink key={key} to={SECTIONS[key].path}>
+                        {SECTIONS[key].name}
+                    </NavLink>
+                ))}
+                <NavLink to="/about-me">About</NavLink>
             </nav>
         </header>
     )

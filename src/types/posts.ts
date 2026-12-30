@@ -1,3 +1,5 @@
+import type { ComponentType } from 'react'
+import { DeparturesBoardArticle } from '../components/articles/DeparturesBoard'
 export type Section = 'code' | 'writing'
 
 export type Post = {
@@ -5,6 +7,7 @@ export type Post = {
     title: string
     date: string // YYYY-MM
     summary: string
+    Body: ComponentType
 }
 
 export const SECTIONS: Record<Section, { name: string; path: string; blurb: string }> = {
@@ -21,6 +24,7 @@ export const posts: Record<Section, Post[]> = {
             title: 'Departures Board',
             date: '2026-12',
             summary: 'Rolling letters in React, styled as a clickable departures board.',
+            Body: DeparturesBoardArticle,
         },
     ],
     writing: [],
