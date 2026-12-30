@@ -1,10 +1,10 @@
-import { Link } from "react-router";
-import { SECTIONS, type Post, type Section } from "../types/posts";
-import { monthOf } from "../utils/datesHelper";
+import { Link } from 'react-router'
+import { SECTIONS, type Post, type Section } from '../types/posts'
+import { monthOf } from '../utils/datesHelper'
 
-type PostIndexProps = { 
-    section: Section,
-    posts: Post[],
+type PostIndexProps = {
+    section: Section
+    posts: Post[]
 }
 
 export function PostIndex({ section, posts }: PostIndexProps) {

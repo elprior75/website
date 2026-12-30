@@ -1,7 +1,7 @@
-import { Link } from "react-router";
-import { posts, SECTION_KEYS, SECTIONS } from "../types/posts";
-import { PostIndex } from "./PostIndex";
-import { Board } from "./Board";
+import { Link } from 'react-router'
+import { posts, SECTION_KEYS, SECTIONS } from '../types/posts'
+import { PostIndex } from './PostIndex'
+import { Board } from './Board'
 
 const SHOWN = 5
 

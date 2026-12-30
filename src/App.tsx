@@ -7,18 +7,17 @@ import { AboutMe } from './components/About'
 import { Footer } from './components/Footer'
 
 function App() {
-  return (
-    <>
-      <Header header="El Prior" />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path= "/station/:slug" element={<StationPage/>} />
-        <Route path="/about-me" element={<AboutMe/>} />
-      </Routes>
-      <Footer name="El Prior" />
-    </>
-  )
+    return (
+        <>
+            <Header header="El Prior" />
+            <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/station/:slug" element={<StationPage />} />
+                <Route path="/about-me" element={<AboutMe />} />
+            </Routes>
+            <Footer name="El Prior" />
+        </>
+    )
 }
-
 
 export default App

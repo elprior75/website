@@ -1,14 +1,14 @@
 export type Section = 'code' | 'writing'
 
 export type Post = {
-    slug: string,
-    title: string,
-    date: string, // YYYY-MM
-    summary: string,
+    slug: string
+    title: string
+    date: string // YYYY-MM
+    summary: string
 }
 
-export const SECTIONS: Record<Section, { name: string, path: string, blurb: string }> = {
-    code: { name: 'Code', path: '/code', blurb: "Bits I build & how I build them." },
+export const SECTIONS: Record<Section, { name: string; path: string; blurb: string }> = {
+    code: { name: 'Code', path: '/code', blurb: 'Bits I build & how I build them.' },
     writing: { name: 'Writing', path: '/writing', blurb: 'Blogs, essays, rambles, etc.' },
 }
 

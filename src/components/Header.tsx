@@ -8,12 +8,13 @@ export function Header({ header }: HeaderProps) {
     return (
         <header className="masthead wrap">
             <Link to="/" className="wordmark">
-                {header}<span lang="ja">エル・プリオル</span>
+                {header}
+                <span lang="ja">エル・プリオル</span>
             </Link>
-        <nav>
-            <NavLink to="/">Departures</NavLink>
-            <NavLink to="/about-me">About Me</NavLink>
-        </nav>
+            <nav>
+                <NavLink to="/">Departures</NavLink>
+                <NavLink to="/about-me">About Me</NavLink>
+            </nav>
         </header>
     )
 }

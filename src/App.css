@@ -1,7 +1,6 @@
-
 .board {
   list-style: none;
-  padding: 0
+  padding: 0;
 }
 
 .row {
@@ -17,7 +16,7 @@
 }
 
 .active {
-  color: var(--yellow)
+  color: var(--yellow);
 }
 
 .sign {
@@ -47,7 +46,7 @@
 }
 
 .details a {
-  color: var(--yellow)
+  color: var(--yellow);
 }
 
 .home {
@@ -57,7 +56,6 @@
   line-height: 1.6;
   text-align: center;
 }
-
 
 .tiles {
   display: flex;
@@ -93,8 +91,13 @@
 }
 
 @keyframes fold {
-  from { transform: rotateX(-90deg); }
-  to { transform: rotateX(0); }
+  from {
+    transform: rotateX(-90deg);
+  }
+
+  to {
+    transform: rotateX(0);
+  }
 }
 
 .line-map {
@@ -149,14 +152,3 @@
 .stop:last-child::after {
   display: none;
 }
-
-
-
-
-
-
-
-
-
-
-
