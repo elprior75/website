@@ -1,4 +1,4 @@
-import { aboutStops } from "../stops"
+import { aboutStops } from "../types/stops"
 
 export function AboutMe() {
     return (
