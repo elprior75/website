@@ -7,7 +7,7 @@ export function Footer({ name }: FooterProps) {
         <footer className="footer wrap">
             <p>{name}</p>
             <nav>
-                <a href="https://github.com/elprior75" target="_blank">
+                <a href="https://github.com/elprior75" target="_blank" rel="noopener noreferrer">
                     GitHub
                 </a>
             </nav>
