@@ -13,3 +13,12 @@ export type Photo = {
 export type Album = { slug: string; title: string; date: string; photos: Photo[] }
 
 export const albums: Album[] = list
+
+// The photo shown on the homepage.
+const COVER = { album: 'france', photo: '100_1037' }
+
+export function coverPhoto() {
+    const album = albums.find((a) => a.slug === COVER.album) ?? albums[0]
+    const photo = album?.photos.find((p) => p.id === COVER.photo) ?? album?.photos[0]
+    return album && photo ? { album, photo } : undefined
+}

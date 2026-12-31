@@ -164,6 +164,20 @@ a:hover {
   margin-bottom: 2.5rem;
 }
 
+.cover {
+  width: min(100% - 2 * var(--gutter), 55rem);
+  margin: 0 auto 4rem;
+}
+
+.cover img {
+  width: 100%;
+}
+
+.cover figcaption {
+  font-size: 1rem;
+  margin-top: 0.6rem;
+}
+
 .home-section {
   margin-top: 3.5rem;
 }

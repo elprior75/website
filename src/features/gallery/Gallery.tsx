@@ -20,7 +20,7 @@ export function Gallery({ photos, label }: GalleryProps) {
                     <li key={p.id} style={{ '--ratio': p.width / p.height } as React.CSSProperties}>
                         <button
                             onClick={() => {
-                                setInterval(i)
+                                setAt(i)
                                 dialog.current?.showModal()
                             }}
                             aria-label={`Enlarge photo ${i + 1}: ${p.alt}`}
