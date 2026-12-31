@@ -9,17 +9,17 @@ export type Photo = {
     height: number
     alt: string
     caption: string
-    position: number | null // 1 = first. null = keep its place in photographs.json
+    order: number | null // 1 = first. null = keep its place in photographs.json
     visible: boolean // false = left off the site
 }
 export type Album = { slug: string; title: string; date: string; photos: Photo[] }
 
-// Photos with a position come first, lowest number first.
+// Photos with an order come first, lowest number first.
 // The rest follow in the order they appear in photographs.json.
 function byPosition(a: Photo, b: Photo) {
-    if (a.position !== null && b.position !== null) return a.position - b.position
-    if (a.position !== null) return -1
-    if (b.position !== null) return 1
+    if (a.order !== null && b.order !== null) return a.order - b.order
+    if (a.order !== null) return -1
+    if (b.order !== null) return 1
     return 0 //
 }
 

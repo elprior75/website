@@ -15,7 +15,7 @@ type Photo = {
     height: number
     alt: string
     caption: string
-    position: number | null // 1 = first position in album. null = keep its place in photographs.json
+    order: number | null // 1 = first position in album. null = keep its place in photographs.json
     visible: boolean // false = left off the site
 }
 type Album = { slug: string; title: string; date: string; photos: Photo[] }
@@ -73,7 +73,7 @@ for (const slug of folders) {
             height,
             alt: old?.alt ?? '',
             caption: old?.caption ?? '',
-            position: old?.position ?? null,
+            order: old?.order ?? null,
             visible: old?.visible ?? true,
         })
     }

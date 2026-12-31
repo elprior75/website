@@ -12,7 +12,7 @@
         "height": 1650,
         "alt": "A person with long wavy hair and a crochet top looking out over a blue sea, seen from behind",
         "caption": "My good friend Charlotte on the ferry from Newhaven to Dieppe.",
-        "position": null,
+        "order": null,
         "visible": true
       },
       {
@@ -23,7 +23,7 @@
         "height": 1650,
         "alt": "A person with long wavy hair and a crochet top looking out over a blue sea, hair blown by the wind against the sea and sky",
         "caption": "My good friend Charlotte on the ferry from Newhaven to Dieppe, looking slightly more dramatic.",
-        "position": null,
+        "order": null,
         "visible": true
       },
       {
@@ -34,7 +34,7 @@
         "height": 1650,
         "alt": "A blue hydrangea in bright sun",
         "caption": "A lovely blue hydrangea in Beaulieu-Sur-Dordogne. I love blue flowers, though I hate this picture.",
-        "position": null,
+        "order": null,
         "visible": true
       },
       {
@@ -45,7 +45,7 @@
         "height": 1650,
         "alt": "A low building and trees at dusk with hills beyond",
         "caption": "Sunset in Beaulieu-Sur-Dordogne. We'd just finished playing boules. I lost terribly.",
-        "position": null,
+        "order": null,
         "visible": true
       },
       {
@@ -56,7 +56,7 @@
         "height": 1650,
         "alt": "A stone courtyard with a turret and battlements built against a cliff",
         "caption": "The turrets of Basilique Saint-Sauveur. It was rather hot.",
-        "position": null,
+        "order": null,
         "visible": true
       },
       {
@@ -67,7 +67,7 @@
         "height": 1650,
         "alt": "Tall stone buildings climbing a cliff under a deep blue sky",
         "caption": "More Rocamadour architecture, more blue sky.",
-        "position": null,
+        "order": null,
         "visible": true
       },
       {
@@ -78,7 +78,7 @@
         "height": 1650,
         "alt": "A narrow street of stone houses and souvenir shops leading to an arched gateway",
         "caption": "I bought a music box from this gift shop. It plays La Vie En Rose.",
-        "position": null,
+        "order": null,
         "visible": true
       },
       {
@@ -89,7 +89,7 @@
         "height": 1650,
         "alt": "A pink hydrangea against dark leaves",
         "caption": "A hydrangea (pink, this time) I spotted in the courtyard of Chapelle Notre-Dame-De-Rocamadour.",
-        "position": null,
+        "order": null,
         "visible": true
       },
       {
@@ -100,7 +100,7 @@
         "height": 1650,
         "alt": "A church garden seen from above marked with crosses and other emblems",
         "caption": "Rocamadour again. I fell in love with it, if you couldn't tell. A school trip crashed my photograph.",
-        "position": null,
+        "order": null,
         "visible": true
       },
       {
@@ -111,8 +111,8 @@
         "height": 1650,
         "alt": "A half-timbered building and a lit street lamp at dusk with a church tower behind",
         "caption": "A lantern and a clothes shop in Rouen. This photograph was overedited and I hate it.",
-        "position": null,
-        "visible": true
+        "order": null,
+        "visible": false
       },
       {
         "id": "100_1001",
@@ -122,7 +122,7 @@
         "height": 2048,
         "alt": "",
         "caption": "",
-        "position": null,
+        "order": 1,
         "visible": true
       },
       {
@@ -133,7 +133,7 @@
         "height": 1536,
         "alt": "",
         "caption": "",
-        "position": null,
+        "order": null,
         "visible": true
       }
     ]

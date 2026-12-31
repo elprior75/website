@@ -13,13 +13,17 @@
 .photo-grid {
   width: min(100% - 2 * var(--gutter), 72rem);
   margin-inline: auto;
-  columns: 2 18rem;
-  column-gap: 1.25rem;
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
 }
 
-.photo-grid li {
-  break-inside: avoid;
-  margin-bottom: 1.25rem;
+.photo-column {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
 }
 
 .photo-grid img {
