@@ -7,7 +7,7 @@ export function PhotographsPage() {
         <main>
             <header className="post-head wrap">
                 <h1>Photography</h1>
-                <p className="standfirst">Welcome to amateur hour.</p>
+                <p className="standfirst">Amateur hour.</p>
             </header>
             {albums.map((a) => (
                 <section key={a.slug} className="photo-section" aria-labelledby={`${a.slug}-title`}>
