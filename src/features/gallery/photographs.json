@@ -1,0 +1,129 @@
+[
+  {
+    "slug": "france",
+    "title": "France",
+    "date": "July 2025",
+    "photos": [
+      {
+        "id": "100_1003",
+        "url": "/photos/france/100_1003.webp",
+        "thumbUrl": "/photos/france/100_1003-thumb.webp",
+        "width": 1536,
+        "height": 2048,
+        "alt": "Two people walking through the streets of Rouen in the early evening",
+        "caption": "An evening in Rouen.",
+        "description": "Featuring two blokes. Hope they don't mind.",
+        "order": 1,
+        "visible": true
+      },
+      {
+        "id": "100_1102",
+        "url": "/photos/france/100_1102.webp",
+        "thumbUrl": "/photos/france/100_1102-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "A narrow street of stone houses and souvenir shops leading to an arched gateway",
+        "caption": "The streets of Rocamadour.",
+        "description": "I bought a music box from this gift shop. It plays La Vie en rose.",
+        "order": 2,
+        "visible": true
+      },
+      {
+        "id": "100_1072",
+        "url": "/photos/france/100_1072.webp",
+        "thumbUrl": "/photos/france/100_1072-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "A stone courtyard with a turret and battlements built against a cliff",
+        "caption": "The turrets of Basilique Saint-Sauveur.",
+        "description": "Blue sky for miles, no cloud in sight. Lovely photograph. Sweaty photographer.",
+        "order": 3,
+        "visible": true
+      },
+      {
+        "id": "100_1037",
+        "url": "/photos/france/100_1037.webp",
+        "thumbUrl": "/photos/france/100_1037-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "A low building and trees at dusk with hills beyond",
+        "caption": "Sunset in Beaulieu-Sur-Dordogne.",
+        "description": "We'd just finished playing boules. I lost terribly.",
+        "order": 4,
+        "visible": true
+      },
+      {
+        "id": "100_1107",
+        "url": "/photos/france/100_1107.webp",
+        "thumbUrl": "/photos/france/100_1107-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "A pink hydrangea against dark leaves",
+        "caption": "Pink hydrangea, Beaulieu-Sur-Dordogne.",
+        "description": "In Japan, these symbolise a beating heart. In Europe, vanity. Here: my foray into the 'Macro' setting on my camera.",
+        "order": 5,
+        "visible": true
+      },
+      {
+        "id": "100_1005",
+        "url": "/photos/france/100_1005.webp",
+        "thumbUrl": "/photos/france/100_1005-thumb.webp",
+        "width": 1080,
+        "height": 1440,
+        "alt": "Two photographs of a person with long wavy hair and a crochet top looking out over a blue sea, seen from behind",
+        "caption": "Charlotte, Newhaven to Dieppe.",
+        "description": "She promptly beat me at Monopoly Deal. Should've pushed her overboard.",
+        "order": 6,
+        "visible": true
+      },
+      {
+        "id": "100_1117",
+        "url": "/photos/france/100_1117.webp",
+        "thumbUrl": "/photos/france/100_1117-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "A church garden seen from above marked with crosses and other emblems",
+        "caption": "Chapelle de l'Hospitalet, Rocamadour.",
+        "description": "I think, anyway. I can't quite remember where I took this.",
+        "order": 7,
+        "visible": true
+      },
+      {
+        "id": "100_1099",
+        "url": "/photos/france/100_1099.webp",
+        "thumbUrl": "/photos/france/100_1099-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "Tall stone buildings climbing a cliff under a deep blue sky",
+        "caption": "Rocamadour architecture.",
+        "description": "More blue sky.",
+        "order": 8,
+        "visible": true
+      },
+      {
+        "id": "100_0870",
+        "url": "/photos/france/100_0870.webp",
+        "thumbUrl": "/photos/france/100_0870-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "A person with long wavy hair and a crochet top looking out over a blue sea, seen from behind",
+        "caption": "Charlotte, Newhaven to Dieppe 2.",
+        "description": "Electric Boogaloo.",
+        "order": 9,
+        "visible": true
+      },
+      {
+        "id": "100_1002",
+        "url": "/photos/france/100_1002.webp",
+        "thumbUrl": "/photos/france/100_1002-thumb.webp",
+        "width": 2048,
+        "height": 1536,
+        "alt": "Tall stone buildings and a cliff-face under a deep blue sky",
+        "caption": "More Rocamadour architecture.",
+        "description": "Less blue sky.",
+        "order": 10,
+        "visible": true
+      }
+    ]
+  }
+]

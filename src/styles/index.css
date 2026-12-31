@@ -78,6 +78,11 @@ a:hover {
   text-decoration-color: currentcolor;
 }
 
+button {
+  font: inherit;
+  color: inherit;
+}
+
 :focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 3px;
@@ -162,6 +167,20 @@ a:hover {
   font-weight: 400;
   font-size: 1.75rem;
   margin-bottom: 2.5rem;
+}
+
+.cover {
+  width: min(100% - 2 * var(--gutter), 45rem);
+  margin: 0 auto 4rem;
+}
+
+.cover img {
+  width: 100%;
+}
+
+.cover figcaption {
+  font-size: 1rem;
+  margin-top: 0.6rem;
 }
 
 .home-section {
