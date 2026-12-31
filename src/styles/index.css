@@ -170,7 +170,7 @@ button {
 }
 
 .cover {
-  width: min(100% - 2 * var(--gutter), 55rem);
+  width: min(100% - 2 * var(--gutter), 45rem);
   margin: 0 auto 4rem;
 }
 
