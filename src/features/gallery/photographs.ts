@@ -9,10 +9,27 @@ export type Photo = {
     height: number
     alt: string
     caption: string
+    position: number | null // 1 = first. null = keep its place in photographs.json
+    visible: boolean // false = left off the site
 }
 export type Album = { slug: string; title: string; date: string; photos: Photo[] }
 
+// Photos with a position come first, lowest number first.
+// The rest follow in the order they appear in photographs.json.
+function byPosition(a: Photo, b: Photo) {
+    if (a.position !== null && b.position !== null) return a.position - b.position
+    if (a.position !== null) return -1
+    if (b.position !== null) return 1
+    return 0 //
+}
+
+// Hidden photos are dropped, and so is any album left with no photos.
 export const albums: Album[] = list
+    .map((album) => ({
+        ...album,
+        photos: album.photos.filter((p) => p.visible).sort(byPosition),
+    }))
+    .filter((album) => album.photos.length > 0)
 
 // The photo shown on the homepage.
 const COVER = { album: 'france', photo: '100_1037' }

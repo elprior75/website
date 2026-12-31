@@ -15,6 +15,8 @@ type Photo = {
     height: number
     alt: string
     caption: string
+    position: number | null // 1 = first position in album. null = keep its place in photographs.json
+    visible: boolean // false = left off the site
 }
 type Album = { slug: string; title: string; date: string; photos: Photo[] }
 
@@ -41,6 +43,14 @@ for (const slug of folders) {
     const files = readdirSync(join(originals, slug))
         .filter((f) => /\.(jpe?g|png|webp)$/i.test(f))
         .sort()
+
+    // Keep the order photos already have in photographs.json; new photos go at the end.
+    // (sort is stable, so new photos stay alphabetical among themselves.)
+    const order = (file: string) => {
+        const i = known?.photos.findIndex((p) => p.id === parse(file).name) ?? -1
+        return i === -1 ? Number.MAX_SAFE_INTEGER : i
+    }
+    files.sort((a, b) => order(a) - order(b))
     for (const file of files) {
         const id = parse(file).name
         const image = sharp(join(originals, slug, file)).rotate()
@@ -63,6 +73,8 @@ for (const slug of folders) {
             height,
             alt: old?.alt ?? '',
             caption: old?.caption ?? '',
+            position: old?.position ?? null,
+            visible: old?.visible ?? true,
         })
     }
     albums.push(album)

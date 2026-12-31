@@ -11,7 +11,9 @@
         "width": 2200,
         "height": 1650,
         "alt": "A person with long wavy hair and a crochet top looking out over a blue sea, seen from behind",
-        "caption": ""
+        "caption": "My good friend Charlotte on the ferry from Newhaven to Dieppe.",
+        "position": null,
+        "visible": true
       },
       {
         "id": "100_0872",
@@ -20,7 +22,9 @@
         "width": 2200,
         "height": 1650,
         "alt": "A person with long wavy hair and a crochet top looking out over a blue sea, hair blown by the wind against the sea and sky",
-        "caption": ""
+        "caption": "My good friend Charlotte on the ferry from Newhaven to Dieppe, looking slightly more dramatic.",
+        "position": null,
+        "visible": true
       },
       {
         "id": "100_1012",
@@ -29,7 +33,9 @@
         "width": 2200,
         "height": 1650,
         "alt": "A blue hydrangea in bright sun",
-        "caption": ""
+        "caption": "A lovely blue hydrangea in Beaulieu-Sur-Dordogne. I love blue flowers, though I hate this picture.",
+        "position": null,
+        "visible": true
       },
       {
         "id": "100_1037",
@@ -38,7 +44,9 @@
         "width": 2200,
         "height": 1650,
         "alt": "A low building and trees at dusk with hills beyond",
-        "caption": ""
+        "caption": "Sunset in Beaulieu-Sur-Dordogne. We'd just finished playing boules. I lost terribly.",
+        "position": null,
+        "visible": true
       },
       {
         "id": "100_1072",
@@ -47,7 +55,9 @@
         "width": 2200,
         "height": 1650,
         "alt": "A stone courtyard with a turret and battlements built against a cliff",
-        "caption": ""
+        "caption": "The turrets of Basilique Saint-Sauveur. It was rather hot.",
+        "position": null,
+        "visible": true
       },
       {
         "id": "100_1099",
@@ -56,7 +66,9 @@
         "width": 2200,
         "height": 1650,
         "alt": "Tall stone buildings climbing a cliff under a deep blue sky",
-        "caption": ""
+        "caption": "More Rocamadour architecture, more blue sky.",
+        "position": null,
+        "visible": true
       },
       {
         "id": "100_1102",
@@ -65,7 +77,9 @@
         "width": 2200,
         "height": 1650,
         "alt": "A narrow street of stone houses and souvenir shops leading to an arched gateway",
-        "caption": ""
+        "caption": "I bought a music box from this gift shop. It plays La Vie En Rose.",
+        "position": null,
+        "visible": true
       },
       {
         "id": "100_1107",
@@ -74,7 +88,9 @@
         "width": 2200,
         "height": 1650,
         "alt": "A pink hydrangea against dark leaves",
-        "caption": ""
+        "caption": "A hydrangea (pink, this time) I spotted in the courtyard of Chapelle Notre-Dame-De-Rocamadour.",
+        "position": null,
+        "visible": true
       },
       {
         "id": "100_1117",
@@ -83,7 +99,9 @@
         "width": 2200,
         "height": 1650,
         "alt": "A church garden seen from above marked with crosses and other emblems",
-        "caption": ""
+        "caption": "Rocamadour again. I fell in love with it, if you couldn't tell. A school trip crashed my photograph.",
+        "position": null,
+        "visible": true
       },
       {
         "id": "100_1175",
@@ -92,7 +110,31 @@
         "width": 2200,
         "height": 1650,
         "alt": "A half-timbered building and a lit street lamp at dusk with a church tower behind",
-        "caption": ""
+        "caption": "A lantern and a clothes shop in Rouen. This photograph was overedited and I hate it.",
+        "position": null,
+        "visible": true
+      },
+      {
+        "id": "100_1001",
+        "url": "/photos/france/100_1001.webp",
+        "thumbUrl": "/photos/france/100_1001-thumb.webp",
+        "width": 1536,
+        "height": 2048,
+        "alt": "",
+        "caption": "",
+        "position": null,
+        "visible": true
+      },
+      {
+        "id": "100_1002",
+        "url": "/photos/france/100_1002.webp",
+        "thumbUrl": "/photos/france/100_1002-thumb.webp",
+        "width": 2048,
+        "height": 1536,
+        "alt": "",
+        "caption": "",
+        "position": null,
+        "visible": true
       }
     ]
   }
