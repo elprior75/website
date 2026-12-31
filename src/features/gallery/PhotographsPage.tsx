@@ -23,7 +23,7 @@ export function PhotographsPage() {
                                 <img
                                     src={p.thumbUrl}
                                     alt={p.alt}
-                                    width={p.height}
+                                    width={p.width}
                                     height={p.height}
                                     loading="lazy"
                                 />
