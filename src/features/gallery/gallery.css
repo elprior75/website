@@ -32,3 +32,58 @@
   color: var(--grey);
   margin-top: 0.35rem;
 }
+
+.photo-grid button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.lightbox {
+  border: 0;
+  padding: 0;
+  background: none;
+  max-width: 96vw;
+  max-height: 96dvh;
+  margin: auto;
+}
+
+.lightbox::backdrop {
+  background: var(--paper);
+}
+
+.lightbox img {
+  width: auto;
+  max-width: 96vw;
+  max-height: 86dvh;
+  margin-inline: auto;
+}
+
+.lightbox figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding-top: 0.75rem;
+}
+
+.lightbox-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.lightbox button {
+  background: none;
+  border: 0;
+  padding: 0.25rem;
+  cursor: pointer;
+}
+
+.lightbox button:hover {
+  text-decoration: underline;
+}

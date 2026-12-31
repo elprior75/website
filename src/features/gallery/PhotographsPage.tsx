@@ -1,5 +1,6 @@
 import './gallery.css'
 import { albums } from './photographs'
+import { Gallery } from './Gallery'
 
 export function PhotographsPage() {
     return (
@@ -14,23 +15,7 @@ export function PhotographsPage() {
                         <h2 id={`${a.slug}-title`}>{a.title}</h2>
                         {a.date && <p className="quiet">{a.date}</p>}
                     </header>
-                    <ul className="photo-grid">
-                        {a.photos.map((p) => (
-                            <li
-                                key={p.id}
-                                style={{ '--ratio': p.width / p.height } as React.CSSProperties}
-                            >
-                                <img
-                                    src={p.thumbUrl}
-                                    alt={p.alt}
-                                    width={p.width}
-                                    height={p.height}
-                                    loading="lazy"
-                                />
-                                {p.caption && <p>{p.caption}</p>}
-                            </li>
-                        ))}
-                    </ul>
+                    <Gallery photos={a.photos} label={`Photographs of ${a.title}`} />
                 </section>
             ))}
         </main>
