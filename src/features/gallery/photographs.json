@@ -5,69 +5,14 @@
     "date": "July 2025",
     "photos": [
       {
-        "id": "100_0870",
-        "url": "/photos/france/100_0870.webp",
-        "thumbUrl": "/photos/france/100_0870-thumb.webp",
-        "width": 2200,
-        "height": 1650,
-        "alt": "A person with long wavy hair and a crochet top looking out over a blue sea, seen from behind",
-        "caption": "My good friend Charlotte on the ferry from Newhaven to Dieppe.",
-        "order": null,
-        "visible": true
-      },
-      {
-        "id": "100_0872",
-        "url": "/photos/france/100_0872.webp",
-        "thumbUrl": "/photos/france/100_0872-thumb.webp",
-        "width": 2200,
-        "height": 1650,
-        "alt": "A person with long wavy hair and a crochet top looking out over a blue sea, hair blown by the wind against the sea and sky",
-        "caption": "My good friend Charlotte on the ferry from Newhaven to Dieppe, looking slightly more dramatic.",
-        "order": null,
-        "visible": true
-      },
-      {
-        "id": "100_1012",
-        "url": "/photos/france/100_1012.webp",
-        "thumbUrl": "/photos/france/100_1012-thumb.webp",
-        "width": 2200,
-        "height": 1650,
-        "alt": "A blue hydrangea in bright sun",
-        "caption": "A lovely blue hydrangea in Beaulieu-Sur-Dordogne. I love blue flowers, though I hate this picture.",
-        "order": null,
-        "visible": true
-      },
-      {
-        "id": "100_1037",
-        "url": "/photos/france/100_1037.webp",
-        "thumbUrl": "/photos/france/100_1037-thumb.webp",
-        "width": 2200,
-        "height": 1650,
-        "alt": "A low building and trees at dusk with hills beyond",
-        "caption": "Sunset in Beaulieu-Sur-Dordogne. We'd just finished playing boules. I lost terribly.",
-        "order": null,
-        "visible": true
-      },
-      {
-        "id": "100_1072",
-        "url": "/photos/france/100_1072.webp",
-        "thumbUrl": "/photos/france/100_1072-thumb.webp",
-        "width": 2200,
-        "height": 1650,
-        "alt": "A stone courtyard with a turret and battlements built against a cliff",
-        "caption": "The turrets of Basilique Saint-Sauveur. It was rather hot.",
-        "order": null,
-        "visible": true
-      },
-      {
-        "id": "100_1099",
-        "url": "/photos/france/100_1099.webp",
-        "thumbUrl": "/photos/france/100_1099-thumb.webp",
-        "width": 2200,
-        "height": 1650,
-        "alt": "Tall stone buildings climbing a cliff under a deep blue sky",
-        "caption": "More Rocamadour architecture, more blue sky.",
-        "order": null,
+        "id": "100_1003",
+        "url": "/photos/france/100_1003.webp",
+        "thumbUrl": "/photos/france/100_1003-thumb.webp",
+        "width": 1536,
+        "height": 2048,
+        "alt": "",
+        "caption": "The streets of Rouen feat. two blokes. Hope they don't mind.",
+        "order": 1,
         "visible": true
       },
       {
@@ -78,7 +23,29 @@
         "height": 1650,
         "alt": "A narrow street of stone houses and souvenir shops leading to an arched gateway",
         "caption": "I bought a music box from this gift shop. It plays La Vie En Rose.",
-        "order": null,
+        "order": 2,
+        "visible": true
+      },
+      {
+        "id": "100_1072",
+        "url": "/photos/france/100_1072.webp",
+        "thumbUrl": "/photos/france/100_1072-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "A stone courtyard with a turret and battlements built against a cliff",
+        "caption": "The turrets of Basilique Saint-Sauveur. It was rather hot.",
+        "order": 3,
+        "visible": true
+      },
+      {
+        "id": "100_1037",
+        "url": "/photos/france/100_1037.webp",
+        "thumbUrl": "/photos/france/100_1037-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "A low building and trees at dusk with hills beyond",
+        "caption": "Sunset in Beaulieu-Sur-Dordogne. We'd just finished playing boules. I lost terribly.",
+        "order": 4,
         "visible": true
       },
       {
@@ -88,8 +55,19 @@
         "width": 2200,
         "height": 1650,
         "alt": "A pink hydrangea against dark leaves",
-        "caption": "A hydrangea (pink, this time) I spotted in the courtyard of Chapelle Notre-Dame-De-Rocamadour.",
-        "order": null,
+        "caption": "A pink hydrangea from the courtyard of Chapelle Notre-Dame-De-Rocamadour.",
+        "order": 5,
+        "visible": true
+      },
+      {
+        "id": "100_1005",
+        "url": "/photos/france/100_1005.webp",
+        "thumbUrl": "/photos/france/100_1005-thumb.webp",
+        "width": 1080,
+        "height": 1440,
+        "alt": "",
+        "caption": "Charlotte twice.",
+        "order": 6,
         "visible": true
       },
       {
@@ -100,29 +78,29 @@
         "height": 1650,
         "alt": "A church garden seen from above marked with crosses and other emblems",
         "caption": "Rocamadour again. I fell in love with it, if you couldn't tell. A school trip crashed my photograph.",
-        "order": null,
+        "order": 7,
         "visible": true
       },
       {
-        "id": "100_1175",
-        "url": "/photos/france/100_1175.webp",
-        "thumbUrl": "/photos/france/100_1175-thumb.webp",
+        "id": "100_1099",
+        "url": "/photos/france/100_1099.webp",
+        "thumbUrl": "/photos/france/100_1099-thumb.webp",
         "width": 2200,
         "height": 1650,
-        "alt": "A half-timbered building and a lit street lamp at dusk with a church tower behind",
-        "caption": "A lantern and a clothes shop in Rouen. This photograph was overedited and I hate it.",
-        "order": null,
-        "visible": false
+        "alt": "Tall stone buildings climbing a cliff under a deep blue sky",
+        "caption": "More Rocamadour architecture, more blue sky.",
+        "order": 8,
+        "visible": true
       },
       {
-        "id": "100_1001",
-        "url": "/photos/france/100_1001.webp",
-        "thumbUrl": "/photos/france/100_1001-thumb.webp",
-        "width": 1536,
-        "height": 2048,
-        "alt": "",
-        "caption": "",
-        "order": 1,
+        "id": "100_0870",
+        "url": "/photos/france/100_0870.webp",
+        "thumbUrl": "/photos/france/100_0870-thumb.webp",
+        "width": 2200,
+        "height": 1650,
+        "alt": "A person with long wavy hair and a crochet top looking out over a blue sea, seen from behind",
+        "caption": "Charlotte again.",
+        "order": 9,
         "visible": true
       },
       {
@@ -132,8 +110,8 @@
         "width": 2048,
         "height": 1536,
         "alt": "",
-        "caption": "",
-        "order": null,
+        "caption": "More Rocamadour architecture, less blue sky.",
+        "order": 10,
         "visible": true
       }
     ]
