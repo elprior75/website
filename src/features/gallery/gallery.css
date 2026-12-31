@@ -1,0 +1,30 @@
+.photo-section + .photo-section {
+  margin-top: 5rem;
+}
+.photo-section header {
+  margin-bottom: 1.5rem;
+}
+.photo-section h2 {
+  font-size: 1.375rem;
+}
+
+.photo-grid {
+  width: min(100% - 2 * var(--gutter), 72rem);
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.photo-grid li {
+  flex: var(--ratio) 1 calc(var(--ratio) * 18rem);
+  max-width: calc(var(--ratio) * 32rem);
+}
+.photo-grid img {
+  width: 100%;
+}
+.photo-grid p {
+  font-size: 1rem;
+  color: var(--grey);
+  margin-top: 0.35rem;
+}
