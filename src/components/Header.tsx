@@ -10,7 +10,6 @@ export function Header({ header }: HeaderProps) {
         <header className="masthead wrap">
             <Link to="/" className="wordmark">
                 {header}
-                <span lang="ja">エル・プリオル</span>
             </Link>
             <nav>
                 {SECTION_KEYS.map((key) => (
