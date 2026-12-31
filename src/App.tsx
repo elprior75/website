@@ -6,6 +6,7 @@ import { AboutMe } from './pages/About'
 import { Footer } from './components/Footer'
 import { SectionPage } from './pages/SectionPage'
 import { PostPage } from './pages/PostPage'
+import { PhotographsPage } from './features/gallery/PhotographsPage'
 
 function App() {
     return (
@@ -19,6 +20,7 @@ function App() {
                 <Route path="/writing" element={<SectionPage section="writing" />} />
                 <Route path="/code/:slug" element={<PostPage section="code" />} />
                 <Route path="/writing/:slug" element={<PostPage section="writing" />} />
+                <Route path="/photographs" element={<PhotographsPage />} />
             </Routes>
             <Footer name="El Prior" />
         </>
