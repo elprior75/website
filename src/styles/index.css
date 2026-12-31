@@ -1,0 +1,244 @@
+:root {
+  --gutter: 1.25rem;
+  --column: 40rem;
+  --paper: #fff;
+  --ink: #1c1c1c;
+  --grey: #6a6a6a;
+  --rule: #e2e2e2;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    400 1.125rem/1.65 'Iowan Old Style',
+    'Palatino Linotype',
+    Palatino,
+    Georgia,
+    'Hiragino Mincho ProN',
+    'Yu Mincho',
+    serif;
+}
+
+/* Remembering how to css:
+  - box-sizing: border-box: padding counts inside element width, not on top. width 100% + padding overflows!
+  - Reset margin / list styles: zeroing gets around browsers own internal spacing on h's / paragraphs / lists etc
+  - text-wrap: balance: spreads long title lines evenly, so one word doesn't end up on its own
+  - img styling: stop overflow on narrow screens, removes gap on inline images 
+*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 
+  - inherit text colour so no default blue
+  - + thin grey underline with darken on hover
+  - keyboard users see black outline on whatever they're tabbed to (not visible for mouse clicks)
+*/
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-decoration-color: #a8a8a8;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-color: currentcolor;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* 
+  - Desktop & phone responsive styling!
+  - content = --column wide or screen width minus --gutter on each side
+  - margin-inline auto centres
+*/
+.wrap {
+  width: min(100% - 2 * var(--gutter), var(--column));
+  margin-inline: auto;
+}
+
+/* 
+  - For dates / secondary information
+*/
+.quiet {
+  color: var(--grey);
+}
+
+/* Header / Footer */
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25rem 2rem;
+  padding-block: 2rem 4rem;
+}
+
+.wordmark {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.wordmark [lang='ja'] {
+  font-weight: 400;
+  color: var(--grey);
+  margin-left: 0.4em;
+}
+
+.masthead nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+
+.masthead nav a {
+  text-decoration: none;
+  color: var(--grey);
+}
+
+.masthead nav a:hover {
+  color: var(--ink);
+}
+
+.masthead nav a.active {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  margin-top: 6rem;
+  padding-block: 1.5rem 3rem;
+  border-top: 1px solid var(--rule);
+  color: var(--grey);
+}
+
+.footer nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+/* Homepage */
+.intro {
+  font-weight: 400;
+  font-size: 1.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.home-section {
+  margin-top: 3.5rem;
+}
+
+.home-section h2 {
+  font-size: 1.135rem;
+  margin-bottom: 1rem;
+}
+
+/* Pages */
+.index {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.index li {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+}
+
+.index p {
+  color: var(--grey);
+  line-height: 1.5;
+}
+
+@media (width <= 560px) {
+  .index li {
+    grid-template-columns: 1fr;
+  }
+}
+
+.post-head {
+  margin-bottom: 2.5rem;
+}
+
+.post-head h1 {
+  font-size: 2.25rem;
+  margin-block: 0.25rem 0.75rem;
+}
+
+.post-head h1 [lang='ja'] {
+  font-weight: 400;
+  color: var(--grey);
+  margin-left: 0.25em;
+}
+
+.standfirst {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.prose > * + * {
+  margin-top: 1.1em;
+}
+
+.prose h2 {
+  font-size: 1.375rem;
+  margin-top: 2em;
+}
+
+.prose code {
+  font:
+    0.85em ui-monospace,
+    Menlo,
+    Consolas,
+    monospace;
+}
+
+.prose figcaption {
+  font-size: 1rem;
+  color: var(--grey);
+  margin-top: 0.6rem;
+}
+
+.neighbours {
+  margin-top: 4rem;
+}

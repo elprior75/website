@@ -9,14 +9,14 @@ jobs:
   build:
     runs-on: ubuntu-latest # Sets VM type
     permissions:
-      contents: read    # To check out the code
-      packages: write   # To push to GHCR
+      contents: read # To check out the code
+      packages: write # To push to GHCR
     steps:
       - name: Check out code
         uses: actions/checkout@v5 # Clone the repo onto the VM (@v5 pins the checkout action version)
 
       - name: Log in to GHCR
-        uses: docker/login-action@v3 
+        uses: docker/login-action@v3
         with:
           registry: ghcr.io
           username: ${{ github.actor }} # User who triggered the run
@@ -29,7 +29,7 @@ jobs:
         id: meta # Name the step so later steps can easily read results (steps.meta.outputs etc..)
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/${{ github.repository }}  # Should become 'elprior75/website'
+          images: ghcr.io/${{ github.repository }} # Should become 'elprior75/website'
           tags: |
             type=sha
             type=raw,value=latest,enable={{is_default_branch}} 
@@ -46,7 +46,7 @@ jobs:
           labels: ${{ steps.meta.outputs.labels }} # Add metadata to image (links package to source repo on Github)
           cache-from: type=gha # Load layers saved from earlier runs using GitHub Actions cache storage before building
           cache-to: type=gha,mode=max # Save layers after building for next time, max saves layers for every stage
-  
+
   deploy:
     needs: build # Wait until new image has been pushed
     runs-on: ubuntu-latest
@@ -58,7 +58,7 @@ jobs:
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
           aws-region: eu-west-2
-      
+
       - name: Pull & restart on the server
         env:
           INSTANCE_ID: ${{ vars.EC2_INSTANCE_ID }}
