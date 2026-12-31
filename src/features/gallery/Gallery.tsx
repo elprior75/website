@@ -70,19 +70,25 @@ export function Gallery({ photos, label }: GalleryProps) {
                 ref={dialog}
                 className="lightbox"
                 aria-label="Photo viewer"
-                onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()}
+                onClick={(e) => {
+                    const target = e.target as HTMLElement
+                    if (target === e.currentTarget || target.classList.contains('lightbox-stage'))
+                        e.currentTarget.close()
+                }}
                 onKeyDown={(e) => {
                     if (e.key === 'ArrowRight') step(1)
                     if (e.key === 'ArrowLeft') step(-1)
                 }}
             >
                 <figure>
-                    <img
-                        src={photo.url}
-                        alt={photo.alt}
-                        width={photo.width}
-                        height={photo.height}
-                    />
+                    <div className="lightbox-stage">
+                        <img
+                            src={photo.url}
+                            alt={photo.alt}
+                            width={photo.width}
+                            height={photo.height}
+                        />
+                    </div>
                     <figcaption>
                         <div className="lightbox-text">
                             {photo.caption && <p>{photo.caption}</p>}
@@ -92,7 +98,7 @@ export function Gallery({ photos, label }: GalleryProps) {
                         </div>
                         <span className="lightbox-controls">
                             <button onClick={() => step(-1)}>Previous</button>
-                            <span>
+                            <span className="lightbox-counter">
                                 {at + 1} / {photos.length}
                             </span>
                             <button onClick={() => step(1)}>Next</button>

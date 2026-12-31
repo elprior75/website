@@ -45,37 +45,83 @@
   cursor: zoom-in;
 }
 
+:root:has(.lightbox[open]) {
+  overflow: hidden;
+}
+
 .lightbox {
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 1.5rem var(--gutter);
   border: 0;
-  padding: 0;
-  background: none;
-  max-width: 96vw;
-  max-height: 96dvh;
-  margin: auto;
+  background: var(--paper);
 }
 
 .lightbox::backdrop {
   background: var(--paper);
 }
 
-.lightbox img {
-  width: auto;
-  max-width: 96vw;
-  max-height: 86dvh;
+.lightbox figure {
+  /* Fixed-height caption bar: fits a caption plus a two-line description, so the
+     photo and buttons never move as the text changes. Anything longer scrolls inside the bar. */
+  --caption-bar: 6.5rem;
+
+  height: 100%;
+  max-width: 72rem;
   margin-inline: auto;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) var(--caption-bar);
+  gap: 0.75rem;
+}
+
+.lightbox-stage {
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-stage img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
 }
 
 .lightbox figcaption {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
   gap: 0.5rem 2rem;
-  padding-top: 0.75rem;
+  overflow-y: auto;
 }
 
 .lightbox-text {
-  flex: 1 1 20rem;
   max-width: 40rem;
+}
+
+/* "1 / 10" and "10 / 10" take the same width, so Next and Close don't shift. */
+.lightbox-counter {
+  min-width: 7ch;
+  text-align: center;
+}
+
+/* Narrow screens: controls on their own row above the text, in a taller bar. */
+@media (width <= 40rem) {
+  .lightbox figure {
+    --caption-bar: 9rem;
+  }
+
+  .lightbox figcaption {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox-controls {
+    order: -1;
+  }
 }
 
 .lightbox-description {
@@ -101,4 +147,8 @@
 
 .lightbox button:hover {
   text-decoration: underline;
+}
+
+.lightbox button:focus-visible {
+  outline-offset: -2px;
 }
