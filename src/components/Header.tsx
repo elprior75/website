@@ -18,7 +18,7 @@ export function Header({ header }: HeaderProps) {
                         {SECTIONS[key].name}
                     </NavLink>
                 ))}
-                <NavLink to="/photographs">Photographs</NavLink>
+                <NavLink to="/photographs">Photography</NavLink>
                 <NavLink to="/about-me">About</NavLink>
             </nav>
         </header>
