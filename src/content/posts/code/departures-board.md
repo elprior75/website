@@ -27,7 +27,7 @@ Real Solari or Pragotron boards (yes I looked into this, yes I spent more time o
 
 My digital interpretation works similarly. The board itself is a list of stations padded to 12 characters, then split into individual letters with their own corresponding `Tile`. Each tile starts blank, then iterates through a reel of characters until it lands on its target letter.
 
-`useState` holds the current character, and `useEffect` sets a timer to move the `key` one step (or character) along. When `key` changes, React redraws the tile (ie 'A' -> 'B') and replays the CSS animation again until `key shown === target`. 
+`useState` holds the current character (`shown`), and `useEffect` sets a timer to move `shown` one step along the reel. The letter's `key` is set to whatever `shown` is, so when `shown` changes, React throws away the old letter and draws a new one (ie 'A' -> 'B'), replaying the CSS animation. This repeats until `shown === target`.
 
 So, each `Tile` iterates individually, with 'A' landing after one step, and 'Y' after 25. I cheated for the hinge and added a `1px` line across the middle of each tile, and a fold keyframe (`transform: rotateX(-90deg)`) to mimic the flip motion.
 
