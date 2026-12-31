@@ -73,6 +73,18 @@
   padding-top: 0.75rem;
 }
 
+.lightbox-text {
+  flex: 1 1 20rem;
+  max-width: 40rem;
+}
+
+.lightbox-description {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--grey);
+  margin-top: 0.25rem;
+}
+
 .lightbox-controls {
   display: flex;
   align-items: center;

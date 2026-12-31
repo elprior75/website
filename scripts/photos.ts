@@ -14,7 +14,8 @@ type Photo = {
     width: number
     height: number
     alt: string
-    caption: string
+    caption: string // shown under the photo in the gallery
+    description: string // shown in the full-size viewer
     order: number | null // 1 = first position in album. null = keep its place in photographs.json
     visible: boolean // false = left off the site
 }
@@ -73,6 +74,7 @@ for (const slug of folders) {
             height,
             alt: old?.alt ?? '',
             caption: old?.caption ?? '',
+            description: old?.description ?? '',
             order: old?.order ?? null,
             visible: old?.visible ?? true,
         })

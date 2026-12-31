@@ -8,7 +8,8 @@ export type Photo = {
     width: number
     height: number
     alt: string
-    caption: string
+    caption: string // shown under the photo in the gallery
+    description: string // shown in the full-size viewer
     order: number | null // 1 = first. null = keep its place in photographs.json
     visible: boolean // false = left off the site
 }

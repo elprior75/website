@@ -84,7 +84,12 @@ export function Gallery({ photos, label }: GalleryProps) {
                         height={photo.height}
                     />
                     <figcaption>
-                        <span>{photo.caption}</span>
+                        <div className="lightbox-text">
+                            {photo.caption && <p>{photo.caption}</p>}
+                            {photo.description && (
+                                <p className="lightbox-description">{photo.description}</p>
+                            )}
+                        </div>
                         <span className="lightbox-controls">
                             <button onClick={() => step(-1)}>Previous</button>
                             <span>
