@@ -17,6 +17,8 @@ function columnsFor(width: number) {
 export function Gallery({ photos, label }: GalleryProps) {
     const dialog = useRef<HTMLDialogElement>(null)
     const grid = useRef<HTMLDivElement>(null)
+    const previousButton = useRef<HTMLButtonElement>(null)
+    const nextButton = useRef<HTMLButtonElement>(null)
     const [at, setAt] = useState(0)
     const [count, setCount] = useState(() => columnsFor(window.innerWidth))
 
@@ -76,8 +78,14 @@ export function Gallery({ photos, label }: GalleryProps) {
                         e.currentTarget.close()
                 }}
                 onKeyDown={(e) => {
-                    if (e.key === 'ArrowRight') step(1)
-                    if (e.key === 'ArrowLeft') step(-1)
+                    if (e.key === 'ArrowRight') {
+                        step(1)
+                        nextButton.current?.focus()
+                    }
+                    if (e.key === 'ArrowLeft') {
+                        step(-1)
+                        previousButton.current?.focus()
+                    }
                 }}
             >
                 <figure>
@@ -97,11 +105,15 @@ export function Gallery({ photos, label }: GalleryProps) {
                             )}
                         </div>
                         <span className="lightbox-controls">
-                            <button onClick={() => step(-1)}>Previous</button>
+                            <button ref={previousButton} onClick={() => step(-1)}>
+                                Previous
+                            </button>
                             <span className="lightbox-counter">
                                 {at + 1} / {photos.length}
                             </span>
-                            <button onClick={() => step(1)}>Next</button>
+                            <button ref={nextButton} onClick={() => step(1)}>
+                                Next
+                            </button>
                             <button onClick={() => dialog.current?.close()}>Close</button>
                         </span>
                     </figcaption>
